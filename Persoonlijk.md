@@ -15,22 +15,22 @@ Na dit hebben we samen deze verschillende componenten aan elkaar verdeeld om een
 ***
 ## Formulieren 
 
-Dit was mijn eigen deel/taak die ik en Rayan moest doen tijdens deze samenwerking. Hieronder zie je het resultaat. <br> 
+Dit was mijn eigen taak die ik en Rayan moesten doen tijdens deze samenwerking. <br>
+We hebben een soort uitleg gegeven over hoe wij checkbox/input text en een aanmaken van pagina hebben gemaakt met een input type="text" / type="checkbox".
 
 ![image](https://user-images.githubusercontent.com/112857932/203754176-8f10c2ce-7850-4b34-ae7f-04ccd2e566d6.png) 
-
+ 
 <br> 
-We hebben een soort uitleg gegeven over hoe wij checkbox/input text en een aanmaken van pagina hebben gemaakt met een input type="tekst" / type="checkbox"! <br>
 
-Zie **Voorbleed** hoe je een Input type="text" kan maken.
+Zie Voorbleed hoe je een **Input type="text"** kan maken.
 
-- HTML
+- html code
 ```html
 <input type="text" name="username" placeholder="hier komt je text">
 ```
 
-Zie **Voorbeeld** hoe je een Checkbox kan maken.
-- HTML
+Zie Voorbeeld hoe je een **Input type="checkbox"** kan maken. 
+- html code
 
 ```html
 <div class="container">
