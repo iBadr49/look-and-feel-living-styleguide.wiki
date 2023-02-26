@@ -1,4 +1,4 @@
-#Interface Audit
+# Interface Audit
 ## Wat hebben wij gedaan?
 We hebben gezamenlijk met de groep een Interface audit uitgevoerd. We begonnen eerst met het maken van screenshots van verschillende componenten van de Vini Mini website, en plaatsten die vervolgens in een gezamenlijk Word document op Teams. Maar al snel waren we het erover eens dat het makkelijker is om samen deze opdracht uit te voeren in Miro. In Miro hebben we de verschillende soorten componenten verdeeld in vierkanten met daarboven de componenten naam. Bekijk hieronder een screenshot van het resultaat in Miro: <br>
 
